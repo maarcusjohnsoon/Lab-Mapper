@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratory Guides - Lab Mapper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="nav-brand">Lab Mapper</a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="templates.html" class="nav-link">Templates</a></li>
+                    <li><a href="guides.html" class="nav-link active">Guides</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Laboratory Guides & Best Practices</h1>
+                <p>Expert guidance for successful multiwell plate experiments and contamination prevention</p>
+            </div>
+        </section>
+
+        <section class="guides-section">
+            <div class="container">
+                <div class="guides-content">
+                    <div class="guide-item fade-in">
+                        <div class="guide-header" onclick="toggleGuide(this)">
+                            <h3>How to Choose the Right Plate Format</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="guide-content">
+                            <div class="guide-body">
+                                <p>Selecting the appropriate plate format is crucial for experimental success. Consider these factors:</p>
+                                
+                                <div class="selection-criteria">
+                                    <div class="criteria-item">
+                                        <h4>Sample Volume Requirements</h4>
+                                        <ul>
+                                            <li><strong>6-well:</strong> 5-10mL capacity - Cell culture, transfections</li>
+                                            <li><strong>24-well:</strong> 1-3mL capacity - Medium-scale cell work</li>
+                                            <li><strong>96-well:</strong> 200-300µL capacity - Standard assays, drug screening</li>
+                                            <li><strong>384-well:</strong> 50-100µL capacity - High-throughput screening</li>
+                                            <li><strong>1536-well:</strong> 5-20µL capacity - Ultra-high-throughput drug discovery</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="criteria-item">
+                                        <h4>Throughput Requirements</h4>
+                                        <p>Higher well density allows more samples per plate but requires more precise liquid handling and specialized equipment.</p>
+                                    </div>
+                                    
+                                    <div class="criteria-item">
+                                        <h4>Detection Method</h4>
+                                        <p>Consider your plate reader capabilities and whether you need optical clarity, black walls for fluorescence, or specialized coatings.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="recommendation-box">
+                                    <h4>💡 Recommendation</h4>
+                                    <p>For most standard applications, 96-well plates offer the best balance of throughput, ease of handling, and compatibility with common laboratory equipment.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guide-item fade-in">
+                        <div class="guide-header" onclick="toggleGuide(this)">
+                            <h3>Experimental Planning Tips</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="guide-content">
+                            <div class="guide-body">
+                                <p>Proper planning prevents poor performance. Follow these essential steps:</p>
+                                
+                                <div class="planning-steps">
+                                    <div class="planning-step">
+                                        <h4>1. Design Your Layout</h4>
+                                        <ul>
+                                            <li>Include positive and negative controls</li>
+                                            <li>Plan for technical replicates (minimum 3)</li>
+                                            <li>Consider edge effects - avoid critical samples in outer wells</li>
+                                            <li>Leave buffer wells around temperature-sensitive assays</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="planning-step">
+                                        <h4>2. Prepare Your Template</h4>
+                                        <ul>
+                                            <li>Use clear, consistent naming conventions</li>
+                                            <li>Color-code different sample types or conditions</li>
+                                            <li>Include concentration information</li>
+                                            <li>Add notes for special handling requirements</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="planning-step">
+                                        <h4>3. Calculate Volumes</h4>
+                                        <ul>
+                                            <li>Account for pipetting losses (add 10-20% extra)</li>
+                                            <li>Consider serial dilution requirements</li>
+                                            <li>Plan for multiple time points if needed</li>
+                                            <li>Verify you have sufficient sample volume</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="planning-step">
+                                        <h4>4. Quality Control Considerations</h4>
+                                        <ul>
+                                            <li>Include blank wells for background subtraction</li>
+                                            <li>Plan control wells to monitor plate-to-plate variation</li>
+                                            <li>Consider including standard curves when applicable</li>
+                                            <li>Document expected results and acceptance criteria</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guide-item fade-in">
+                        <div class="guide-header" onclick="toggleGuide(this)">
+                            <h3>Avoiding Common Mistakes</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="guide-content">
+                            <div class="guide-body">
+                                <p>Learn from common pitfalls to ensure experimental success:</p>
+                                
+                                <div class="mistakes-section">
+                                    <div class="mistake-category">
+                                        <h4>🚫 Sample Handling Errors</h4>
+                                        <div class="mistake-list">
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Not mixing samples thoroughly before pipetting
+                                                <br><strong>Solution:</strong> Vortex or pipette up and down 3-5 times before each use
+                                            </div>
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Using the same tip for multiple wells
+                                                <br><strong>Solution:</strong> Change tips between every well to prevent cross-contamination
+                                            </div>
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Adding samples to wrong wells
+                                                <br><strong>Solution:</strong> Double-check template and work systematically (row by row)
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mistake-category">
+                                        <h4>⚠️ Equipment and Environment</h4>
+                                        <div class="mistake-list">
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Not calibrating pipettes regularly
+                                                <br><strong>Solution:</strong> Follow manufacturer's calibration schedule (typically annually)
+                                            </div>
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Working in non-sterile conditions
+                                                <br><strong>Solution:</strong> Use laminar flow hood or maintain clean bench space
+                                            </div>
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Ignoring temperature effects
+                                                <br><strong>Solution:</strong> Allow reagents to equilibrate to room temperature before use
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mistake-category">
+                                        <h4>📊 Data and Documentation</h4>
+                                        <div class="mistake-list">
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Poor record keeping
+                                                <br><strong>Solution:</strong> Document everything in real-time, including deviations from protocol
+                                            </div>
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Not backing up plate maps
+                                                <br><strong>Solution:</strong> Save digital copies and keep physical printouts with data
+                                            </div>
+                                            <div class="mistake">
+                                                <strong>Mistake:</strong> Rushing through setup
+                                                <br><strong>Solution:</strong> Take time to verify each step - accuracy over speed
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guide-item fade-in">
+                        <div class="guide-header" onclick="toggleGuide(this)">
+                            <h3>Pipetting Best Practices</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="guide-content">
+                            <div class="guide-body">
+                                <p>Master these pipetting techniques for accurate and reproducible results:</p>
+                                
+                                <div class="techniques-grid">
+                                    <div class="technique-card">
+                                        <h4>Pre-wetting</h4>
+                                        <p>Aspirate and dispense the liquid 2-3 times to equilibrate the tip before the actual transfer.</p>
+                                    </div>
+                                    
+                                    <div class="technique-card">
+                                        <h4>Proper Angle</h4>
+                                        <p>Hold pipette vertically (90°) for aspiration and dispense at a slight angle (45°) against the well wall.</p>
+                                    </div>
+                                    
+                                    <div class="technique-card">
+                                        <h4>Smooth Motion</h4>
+                                        <p>Press plunger smoothly and consistently. Avoid rapid or jerky movements that create aerosols.</p>
+                                    </div>
+                                    
+                                    <div class="technique-card">
+                                        <h4>First Stop Rule</h4>
+                                        <p>For aqueous solutions, press only to the first stop when aspirating and dispensing.</p>
+                                    </div>
+                                    
+                                    <div class="technique-card">
+                                        <h4>Tip Immersion</h4>
+                                        <p>Immerse tip 2-3mm below liquid surface. Adjust depth as volume decreases.</p>
+                                    </div>
+                                    
+                                    <div class="technique-card">
+                                        <h4>Touch-off</h4>
+                                        <p>Gently touch tip to well wall after dispensing to remove hanging drops.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="volume-guide">
+                                    <h4>Volume-Specific Tips</h4>
+                                    <div class="volume-recommendations">
+                                        <div class="volume-item">
+                                            <strong>&lt; 10µL:</strong> Use P10 pipette, work slowly, consider positive displacement pipettes for viscous samples
+                                        </div>
+                                        <div class="volume-item">
+                                            <strong>10-200µL:</strong> Use P200 pipette, work in middle range (20-180µL) for best accuracy
+                                        </div>
+                                        <div class="volume-item">
+                                            <strong>200-1000µL:</strong> Use P1000 pipette, consider reverse pipetting for volatile or viscous liquids
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guide-item fade-in">
+                        <div class="guide-header" onclick="toggleGuide(this)">
+                            <h3>Quality Control and Validation</h3>
+                            <span class="toggle-icon">+</span>
+                        </div>
+                        <div class="guide-content">
+                            <div class="guide-body">
+                                <p>Implement these QC measures to ensure reliable results:</p>
+                                
+                                <div class="qc-sections">
+                                    <div class="qc-section">
+                                        <h4>🔍 Pre-Experiment Checks</h4>
+                                        <ul>
+                                            <li>Verify pipette calibration certificates</li>
+                                            <li>Check reagent expiration dates and storage conditions</li>
+                                            <li>Confirm plate compatibility with detection method</li>
+                                            <li>Review and approve experimental design</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="qc-section">
+                                        <h4>📋 During Experiment</h4>
+                                        <ul>
+                                            <li>Use positive and negative controls in every assay</li>
+                                            <li>Include technical replicates (minimum n=3)</li>
+                                            <li>Monitor control values for consistency</li>
+                                            <li>Document any deviations from protocol</li>
+                                        </ul>
+                                    </div>
+                                    
+                                    <div class="qc-section">
+                                        <h4>📊 Post-Experiment Analysis</h4>
+                                        <ul>
+                                            <li>Calculate coefficient of variation (CV) for replicates</li>
+                                            <li>Check for systematic errors or trends</li>
+                                            <li>Compare results with historical data</li>
+                                            <li>Perform statistical analysis appropriate for your data</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                
+                                <div class="acceptance-criteria">
+                                    <h4>Typical Acceptance Criteria</h4>
+                                    <p><strong>Technical Replicates:</strong> CV &lt; 15% for most assays</p>
+                                    <p><strong>Controls:</strong> Within 2 standard deviations of historical mean</p>
+                                    <p><strong>Background:</strong> &lt; 10% of positive control signal</p>
+                                    <p><strong>Dynamic Range:</strong> Signal-to-background ratio &gt; 3:1</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Lab Mapper. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

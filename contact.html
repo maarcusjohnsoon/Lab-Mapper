@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Lab Mapper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <a href="index.html" class="nav-brand">Lab Mapper</a>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="templates.html" class="nav-link">Templates</a></li>
+                    <li><a href="guides.html" class="nav-link">Guides</a></li>
+                    <li><a href="resources.html" class="nav-link">Resources</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                </ul>
+                <div class="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Contact Lab Mapper</h1>
+                <p>We'd love to hear from you. Reach out with questions, feedback, or collaboration ideas.</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container">
+                <div class="contact-content">
+                    <div class="contact-info fade-in">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <span>📧</span>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email Us</h3>
+                                <p>For questions, feedback, or collaboration opportunities</p>
+                                <a href="mailto:contact@labmapper.com" class="contact-link">contact@labmapper.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <span>💡</span>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Suggest Templates</h3>
+                                <p>Have a specific plate format or template request?</p>
+                                <p class="contact-description">Let us know what formats would be most helpful for your research, and we'll prioritize adding them to our collection.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <span>🤝</span>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Collaboration</h3>
+                                <p>Interested in contributing content or partnering with us?</p>
+                                <p class="contact-description">We welcome collaborations with laboratory professionals, researchers, and organizations who share our mission of improving laboratory workflows.</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <span>🐛</span>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Report Issues</h3>
+                                <p>Found a problem with a template or website issue?</p>
+                                <p class="contact-description">Help us improve by reporting any errors, broken links, or suggestions for better usability.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-section fade-in">
+                        <div class="form-container">
+                            <h2>Send us a Message</h2>
+                            <form class="contact-form" id="contactForm">
+                                <div class="form-group">
+                                    <label for="name">Name *</label>
+                                    <input type="text" id="name" name="name" required class="form-input">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">Email *</label>
+                                    <input type="email" id="email" name="email" required class="form-input">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="organization">Organization</label>
+                                    <input type="text" id="organization" name="organization" class="form-input">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="subject">Subject *</label>
+                                    <select id="subject" name="subject" required class="form-select">
+                                        <option value="">Select a topic</option>
+                                        <option value="template-request">Template Request</option>
+                                        <option value="feedback">General Feedback</option>
+                                        <option value="collaboration">Collaboration</option>
+                                        <option value="bug-report">Bug Report</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message">Message *</label>
+                                    <textarea id="message" name="message" rows="6" required class="form-textarea" placeholder="Please provide as much detail as possible..."></textarea>
+                                </div>
+
+                                <button type="submit" class="submit-button">
+                                    <span class="button-text">Send Message</span>
+                                    <span class="button-loader" style="display: none;">Sending...</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-section fade-in">
+                    <h2>Frequently Asked Questions</h2>
+                    <div class="faq-grid">
+                        <div class="faq-item">
+                            <h4>Are your templates really free?</h4>
+                            <p>Yes! All templates are completely free to download and use for any research purpose. No registration or payment required.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Can I modify the templates?</h4>
+                            <p>Absolutely. All templates are provided in editable formats so you can customize them for your specific needs.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Do you have templates for custom plate formats?</h4>
+                            <p>We focus on standard formats, but we're always open to requests. Contact us with your specific requirements.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>How often do you add new templates?</h4>
+                            <p>We regularly update our collection based on user feedback and emerging laboratory needs. Check back frequently for new additions.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Can I contribute templates or content?</h4>
+                            <p>Yes! We welcome contributions from the laboratory community. Reach out to discuss collaboration opportunities.</p>
+                        </div>
+
+                        <div class="faq-item">
+                            <h4>Do you provide technical support?</h4>
+                            <p>While we can't provide extensive technical support, we're happy to help with questions about template usage and formatting.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Lab Mapper. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
